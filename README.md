@@ -1,6 +1,6 @@
 <p align="center"><img src="banner.png" alt="Anna | آنا"></p>
 
-<p align="center"><b>Android app in testing | تطبيق أندرويد قيد الاختبار</b><br>No download available yet</p>
+<p align="center"><b>Android app in testing | تطبيق أندرويد قيد الاختبار</b><br>Version 1.2.7 · versionCode 20 · 16.2 MB · 16 Dec 2026<br><a href="https://drive.usercontent.google.com/download?id=1o74li3VJt_xubLWpdMHMDQf5gsD8ZMEQ&export=download&confirm=t">Download the APK | حمّل التطبيق</a></p>
 
 <div dir="rtl">
 
@@ -8,7 +8,7 @@
 
 آنا تطبيق محادثة صوتية مباشرة لتدريب الكلام بالألمانية. تتكلم وتسمع الرد بصوت، وتصحّح لك أثناء الكلام. تختار اللغة والمستوى (A1 إلى B2) والموقف، وفيه دفتر تصحيحات محفوظ على جهازك فقط.
 
-> **حدود النسخة الحالية:** نسخة قيد الاختبار على أندرويد. تأكّدنا من مكالمة على الإصدار 1.0.9 على هاتف حقيقي واحد في 27 نوفمبر 2026. لسه التحقق من الاستخدام العام والخصوصية ودقة التصحيح التعليمي غير مكتمل. تعتمد على نموذج ذكاء اصطناعي تجريبي ولا يوجد ضمان لتوفّره. لا يوجد تنزيل متاح حاليًا.
+> **حدود النسخة الحالية:** نسخة قيد الاختبار على أندرويد، آخرها 1.2.7 (versionCode 20، 16.2 ميجا، 16 ديسمبر 2026) وفيها سيناريوهين محادثة جداد. تأكّدنا من مكالمة على الإصدار 1.0.9 على هاتف حقيقي واحد في 27 نوفمبر 2026. لسه التحقق من الاستخدام العام والخصوصية ودقة التصحيح التعليمي غير مكتمل. تعتمد على نموذج ذكاء اصطناعي تجريبي ولا يوجد ضمان لتوفّره. الملف موقّع بنفس مفتاح آنا المستخدم في النسخ السابقة، فينزل فوق النسخة القديمة. التحميل: https://drive.usercontent.google.com/download?id=1o74li3VJt_xubLWpdMHMDQf5gsD8ZMEQ&export=download&confirm=t
 
 </div>
 
@@ -16,7 +16,7 @@
 
 Anna is a live voice conversation app for practicing German. You speak, hear a spoken reply, and get corrections as you talk. You pick the language, level (A1 to B2) and scenario. A corrections notebook is stored only on your device.
 
-> **Current limits:** Android test build. A call on version 1.0.9 was confirmed on one real phone on 27 Nov 2026. Use by the general public, privacy and the accuracy of the teaching corrections are not fully validated. It relies on an experimental AI model with no guarantee of availability. No download is available yet.
+> **Current limits:** Android test build, now version 1.2.7 (versionCode 20, 16.2 MB, 16 Dec 2026) with two new conversation scenarios. A call on version 1.0.9 was confirmed on one real phone on 27 Nov 2026. Use by the general public, privacy and the accuracy of the teaching corrections are not fully validated. It relies on an experimental AI model with no guarantee of availability. The APK is signed with the same Anna upload key as earlier builds, so it installs over the previous version. Download: https://drive.usercontent.google.com/download?id=1o74li3VJt_xubLWpdMHMDQf5gsD8ZMEQ&export=download&confirm=t
 
 ## Features | المزايا
 
