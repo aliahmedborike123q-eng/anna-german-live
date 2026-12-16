@@ -1,7 +1,7 @@
 # Changelog
 
 ## 2026-12-16
-- Version 1.2.7 (versionCode 20, 16.2 MB): two new conversation scenarios.
+- Version 1.2.7 (versionCode 20, 16.2 MB): two new conversation scenarios (At the Pharmacy and Looking for an Apartment, 10 instead of 8).
 - Signed with the same Anna upload key as earlier builds, so it installs over the previous version.
 - Download: https://drive.usercontent.google.com/download?id=1o74li3VJt_xubLWpdMHMDQf5gsD8ZMEQ&export=download&confirm=t
 
