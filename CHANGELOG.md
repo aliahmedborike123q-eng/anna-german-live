@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-17
+- Version 1.2.9 (versionCode 22, 16.2 MB): two new conversation scenarios (At the Restaurant and On the Train, 12 instead of 10) and a review call built from the corrections notebook - the last 8 saved corrections steer the conversation, and a review banner shows while it runs.
+- Version 1.2.8 (versionCode 21, 16.2 MB): pronunciation is now part of the correction rules (once per call, no phonetic symbols), and it switches off with the corrections toggle.
+- Both signed with the same Anna upload key as earlier builds, so they install over the previous version.
+- Download: https://drive.usercontent.google.com/download?id=1HxatU5GdcQZ7TPXjX4u0MoFcsAPlqwt7&export=download&confirm=t
+
 ## 2026-12-16
 - Version 1.2.7 (versionCode 20, 16.2 MB): two new conversation scenarios (At the Pharmacy and Looking for an Apartment, 10 instead of 8).
 - Signed with the same Anna upload key as earlier builds, so it installs over the previous version.
