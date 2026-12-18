@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-18
+- Version 1.2.10 (versionCode 23, 16.2 MB): a new clothes-shopping scenario (Kleidung kaufen, 13 scenarios instead of 12) and an end-of-call summary card that shows the corrections the call just saved, with a shortcut into a review call. Dismiss it with "قفل"; a call that never connected shows no summary.
+- Signed with the same Anna upload key as earlier builds, so it installs over the previous version.
+- Download: https://drive.usercontent.google.com/download?id=1sICjPZhsYvfdVnu4WPONy17dZOu3Zmng&export=download&confirm=t
+
 ## 2026-12-17
 - Version 1.2.9 (versionCode 22, 16.2 MB): two new conversation scenarios (At the Restaurant and On the Train, 12 instead of 10) and a review call built from the corrections notebook - the last 8 saved corrections steer the conversation, and a review banner shows while it runs.
 - Version 1.2.8 (versionCode 21, 16.2 MB): pronunciation is now part of the correction rules (once per call, no phonetic symbols), and it switches off with the corrections toggle.
