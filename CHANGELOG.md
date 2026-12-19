@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-19
+- Version 1.2.11 (versionCode 24, 16.2 MB): notebook housekeeping - delete one saved correction, or tap the practice icon on a single correction to start a review call that only drills that sentence. Note text now gets its own line, with practice / copy / delete under it.
+- Signed with the same Anna upload key as earlier builds, so it installs over the previous version.
+- Download: https://drive.usercontent.google.com/download?id=1fcyurE3kgO2UPJSw_xFipNWhaJmcGd4-&export=download&confirm=t
+
 ## 2026-12-18
 - Version 1.2.10 (versionCode 23, 16.2 MB): a new clothes-shopping scenario (Kleidung kaufen, 13 scenarios instead of 12) and an end-of-call summary card that shows the corrections the call just saved, with a shortcut into a review call. Dismiss it with "قفل"; a call that never connected shows no summary.
 - Signed with the same Anna upload key as earlier builds, so it installs over the previous version.
