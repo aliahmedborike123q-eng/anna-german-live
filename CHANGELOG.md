@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-19 (later)
+- Version 1.2.12 (versionCode 25, 16.2 MB): a progress card at the top of the Learn tab - finished calls, consecutive practice days, and saved corrections, stored on the device only. A streak keeps going for a call on the same or the next calendar day and restarts after a longer gap.
+- Signed with the same Anna upload key as earlier builds, so it installs over the previous version.
+- Download: https://drive.usercontent.google.com/download?id=1sg8nMcAJwy4GGft4GbQMxoW5FxfhQdXn&export=download&confirm=t
+
 ## 2026-12-19
 - Version 1.2.11 (versionCode 24, 16.2 MB): notebook housekeeping - delete one saved correction, or tap the practice icon on a single correction to start a review call that only drills that sentence. Note text now gets its own line, with practice / copy / delete under it.
 - Signed with the same Anna upload key as earlier builds, so it installs over the previous version.
