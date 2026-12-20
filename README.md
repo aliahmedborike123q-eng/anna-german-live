@@ -1,6 +1,6 @@
 <p align="center"><img src="banner.png" alt="Anna | آنا"></p>
 
-<p align="center"><b>Android app in testing | تطبيق أندرويد قيد الاختبار</b><br>Version 1.2.12 · versionCode 25 · 16.2 MB · 19 Dec 2026<br><a href="https://drive.usercontent.google.com/download?id=1sg8nMcAJwy4GGft4GbQMxoW5FxfhQdXn&export=download&confirm=t">Download the APK | حمّل التطبيق</a></p>
+<p align="center"><b>Android app in testing | تطبيق أندرويد قيد الاختبار</b><br>Version 1.2.13 · versionCode 26 · 16.2 MB · 19 Dec 2026<br><a href="https://drive.usercontent.google.com/download?id=1vWtv6K06q4MgKAN6wSDX8va5aA1MZVc3&export=download&confirm=t">Download the APK | حمّل التطبيق</a></p>
 
 <div dir="rtl">
 
@@ -8,7 +8,7 @@
 
 آنا تطبيق محادثة صوتية مباشرة لتدريب الكلام بالألمانية. تتكلم وتسمع الرد بصوت، وتصحّح لك أثناء الكلام. تختار اللغة والمستوى (A1 إلى B2) والموقف، وفيه دفتر تصحيحات محفوظ على جهازك فقط.
 
-> **حدود النسخة الحالية:** نسخة قيد الاختبار على أندرويد، آخرها 1.2.12 (versionCode 25، 16.2 ميجا، 19 ديسمبر 2026) وفيها كارت «تقدمي» في تبويب التعلّم: عدد مكالماتك، وعدد الأيام المتتابعة اللي بتتدرّب فيها، وعدد التصحيحات المحفوظة — كلها على موبايلك بس. وكمان إدارة لدفتر التصحيحات (مسح تصحيح واحد أو التدرّب على تصحيح بعينه)، وملخص بعد كل مكالمة، و١٣ سيناريو محادثة. تأكّدنا من مكالمة على الإصدار 1.0.9 على هاتف حقيقي واحد في 27 نوفمبر 2026. لسه التحقق من الاستخدام العام والخصوصية ودقة التصحيح التعليمي غير مكتمل. تعتمد على نموذج ذكاء اصطناعي تجريبي ولا يوجد ضمان لتوفّره. الملف موقّع بنفس مفتاح آنا المستخدم في النسخ السابقة، فينزل فوق النسخة القديمة. التحميل: https://drive.usercontent.google.com/download?id=1sg8nMcAJwy4GGft4GbQMxoW5FxfhQdXn&export=download&confirm=t
+> **حدود النسخة الحالية:** نسخة قيد الاختبار على أندرويد، آخرها 1.2.13 (versionCode 26، 16.2 ميجا، 19 ديسمبر 2026) وفيها بحث في السيناريوهات (بالعربي أو الألماني) فوق قايمة الـ١٣ سيناريو، وكارت «تقدمي» في تبويب التعلّم: عدد مكالماتك، وعدد الأيام المتتابعة اللي بتتدرّب فيها، وعدد التصحيحات المحفوظة — كلها على موبايلك بس. وكمان إدارة لدفتر التصحيحات (مسح تصحيح واحد أو التدرّب على تصحيح بعينه)، وملخص بعد كل مكالمة، و١٣ سيناريو محادثة. تأكّدنا من مكالمة على الإصدار 1.0.9 على هاتف حقيقي واحد في 27 نوفمبر 2026. لسه التحقق من الاستخدام العام والخصوصية ودقة التصحيح التعليمي غير مكتمل. تعتمد على نموذج ذكاء اصطناعي تجريبي ولا يوجد ضمان لتوفّره. الملف موقّع بنفس مفتاح آنا المستخدم في النسخ السابقة، فينزل فوق النسخة القديمة. التحميل: https://drive.usercontent.google.com/download?id=1vWtv6K06q4MgKAN6wSDX8va5aA1MZVc3&export=download&confirm=t
 
 </div>
 
@@ -16,7 +16,7 @@
 
 Anna is a live voice conversation app for practicing German. You speak, hear a spoken reply, and get corrections as you talk. You pick the language, level (A1 to B2) and scenario. A corrections notebook is stored only on your device.
 
-> **Current limits:** Android test build, now version 1.2.12 (versionCode 25, 16.2 MB, 19 Dec 2026) with a progress card on the Learn tab (calls, consecutive practice days, saved corrections - all kept on the device), notebook housekeeping (delete one correction or drill one specific correction), the end-of-call summary, and 13 conversation scenarios. A call on version 1.0.9 was confirmed on one real phone on 27 Nov 2026. Use by the general public, privacy and the accuracy of the teaching corrections are not fully validated. It relies on an experimental AI model with no guarantee of availability. The APK is signed with the same Anna upload key as earlier builds, so it installs over the previous version. Download: https://drive.usercontent.google.com/download?id=1sg8nMcAJwy4GGft4GbQMxoW5FxfhQdXn&export=download&confirm=t
+> **Current limits:** Android test build, now version 1.2.13 (versionCode 26, 16.2 MB, 19 Dec 2026) with a search box over the 13 scenarios (Arabic or German), a progress card on the Learn tab (calls, consecutive practice days, saved corrections - all kept on the device), notebook housekeeping (delete one correction or drill one specific correction), the end-of-call summary, and 13 conversation scenarios. A call on version 1.0.9 was confirmed on one real phone on 27 Nov 2026. Use by the general public, privacy and the accuracy of the teaching corrections are not fully validated. It relies on an experimental AI model with no guarantee of availability. The APK is signed with the same Anna upload key as earlier builds, so it installs over the previous version. Download: https://drive.usercontent.google.com/download?id=1vWtv6K06q4MgKAN6wSDX8va5aA1MZVc3&export=download&confirm=t
 
 ## Features | المزايا
 
