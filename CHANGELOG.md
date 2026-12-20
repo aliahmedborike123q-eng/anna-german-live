@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-20
+- Version 1.2.13 (versionCode 26, 16.2 MB): a search box above the scenario list - type Arabic or German words (letter variants like أ/ا and ة/ه are matched) to narrow the 13 scenarios, with a live count and a "no results" hint.
+- Signed with the same Anna upload key as earlier builds, so it installs over the previous version.
+- Download: https://drive.usercontent.google.com/download?id=1vWtv6K06q4MgKAN6wSDX8va5aA1MZVc3&export=download&confirm=t
+
 ## 2026-12-19 (later)
 - Version 1.2.12 (versionCode 25, 16.2 MB): a progress card at the top of the Learn tab - finished calls, consecutive practice days, and saved corrections, stored on the device only. A streak keeps going for a call on the same or the next calendar day and restarts after a longer gap.
 - Signed with the same Anna upload key as earlier builds, so it installs over the previous version.
