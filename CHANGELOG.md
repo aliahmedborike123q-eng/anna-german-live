@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-21
+- Version 1.2.14 (versionCode 27, 16.2 MB): share the corrections notebook - the "مشاركة" button sends every saved correction as clean text (markers stripped) through Android's share sheet, and the notebook header now gives the title its own space.
+- Signed with the same Anna upload key as earlier builds, so it installs over the previous version.
+- Download: https://drive.usercontent.google.com/download?id=1zKF7AndgCe8ZpGX-_3UXfZ--9qc5kCea&export=download&confirm=t
+
 ## 2026-12-20
 - Version 1.2.13 (versionCode 26, 16.2 MB): a search box above the scenario list - type Arabic or German words (letter variants like أ/ا and ة/ه are matched) to narrow the 13 scenarios, with a live count and a "no results" hint.
 - Signed with the same Anna upload key as earlier builds, so it installs over the previous version.
