@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-22
+- Version 1.2.15 (versionCode 28, 16.2 MB): a "تصحيح النطق" switch in Settings - turn pronunciation correction off while grammar, word order and vocabulary are still corrected; it sits inside the corrections rules, so switching corrections off still switches it off too.
+- Signed with the same Anna upload key as earlier builds, so it installs over the previous version.
+- Download: https://drive.usercontent.google.com/download?id=1raindTP3UU4NMszUL4rub714MWYjscEK&export=download&confirm=t
+
 ## 2026-12-21
 - Version 1.2.14 (versionCode 27, 16.2 MB): share the corrections notebook - the "مشاركة" button sends every saved correction as clean text (markers stripped) through Android's share sheet, and the notebook header now gives the title its own space.
 - Signed with the same Anna upload key as earlier builds, so it installs over the previous version.
